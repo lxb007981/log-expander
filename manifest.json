@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Log Expander Script",
+  "version": "1.0",
+  "description": "Expands logs and scrolls down.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Run Log Expander"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
